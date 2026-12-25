@@ -34,7 +34,7 @@ I build complete web products, from the database and the API to a fast, polished
 <h2 align="center"><img src="assets/section-what-i-do.svg" width="100%" alt="What I do" /></h2>
 
 - ⚙️ **Backend**: REST APIs with Spring Boot and Java, clean architecture, validation and security.
-- 🎨 **Frontend**: Angular and React / Next.js apps, responsive and accessible, with smooth motion.
+- 🎨 **Frontend**: Angular apps, responsive and accessible, with smooth motion.
 - 🗄️ **Databases**: PostgreSQL schema design, constraints, triggers and row-level security; Supabase.
 - 🚀 **Delivery**: Git and Bitbucket workflows, CI/CD pipelines with Jenkins, code review, automated tests and deployment.
 

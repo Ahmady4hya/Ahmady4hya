@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,100:2cb67d&height=180&section=header&text=Ahmad%20Yahya&fontColor=ffffff&fontSize=52&fontAlignY=36&animation=fadeIn&desc=Software%20Engineer&descAlignY=58&descSize=20" alt="Ahmad Yahya, Software Engineer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:7f5af0,100:2cb67d&height=200&section=header&text=Ahmad%20Yahya&fontColor=ffffff&fontSize=52&animation=twinkling&desc=Software%20Engineer&descAlignY=72&descSize=20" alt="Ahmad Yahya, Software Engineer" width="100%" />
 
 <a href="https://github.com/Ahmady4hya">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7F5AF0&center=true&vCenter=true&width=520&lines=Spring+Boot+%7C+Angular;Java+%C2%B7+TypeScript+%C2%B7+PostgreSQL;From+the+database+to+a+polished+UI" alt="Spring Boot | Angular · Java · TypeScript · PostgreSQL · From the database to a polished UI" />
@@ -45,5 +45,12 @@ I build complete web products, from the database and the API to a fast, polished
 ## 🌱 Principles
 
 Clean, readable code · SOLID and DRY · Mobile-first, accessible UI · Business rules enforced on the server
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmady4hya/Ahmady4hya/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Ahmady4hya/Ahmady4hya/output/github-snake.svg" alt="A snake eating my contribution graph" />
+  </picture>
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,100:2cb67d&height=110&section=footer" alt="" width="100%" />

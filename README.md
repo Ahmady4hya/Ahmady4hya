@@ -20,6 +20,21 @@ I build complete web products, from the database and the API to a fast, polished
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,postgres,supabase,git,jenkins,bitbucket,vercel&perline=9" alt="React, Next.js, Tailwind CSS, PostgreSQL, Supabase, Git, Jenkins, Bitbucket, Vercel" />
 </p>
 
+## 🤖 AI engineering
+
+<p align="center">
+  <img src="https://img.shields.io/badge/RAG-7F5AF0?style=for-the-badge&logoColor=white" alt="RAG" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-2CB67D?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Langfuse-0A0A0A?style=for-the-badge&logo=langfuse&logoColor=white" alt="Langfuse" />
+  <img src="https://img.shields.io/badge/MCP-D97757?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" />
+</p>
+
+- **RAG:** retrieval pipelines with embeddings and vector search, so answers come from your own data.
+- **LangChain & LangGraph:** LLM apps and multi-step agents with tools, memory and controlled flows.
+- **Langfuse:** tracing, evaluation and cost tracking for LLM apps in production.
+- **MCP servers:** connecting models to tools, APIs and databases through the Model Context Protocol.
+
 ## 💼 What I do
 
 - **Backend:** REST APIs with Spring Boot and Java, clean architecture, validation and security.

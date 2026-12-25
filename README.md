@@ -49,7 +49,9 @@ I build complete web products, from the database and the API to a fast, polished
 <h2 align="center"><img src="assets/section-contact.svg" width="100%" alt="Contact" /></h2>
 
 <p align="center">
-  <a href="mailto:ahmadsamerps@gmail.com"><img src="https://img.shields.io/badge/Email-ahmadsamerps%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: ahmadsamerps@gmail.com" /></a>
+  <a href="https://www.linkedin.com/in/ahmady4hya/"><img src="assets/contact-linkedin.svg" width="320" alt="LinkedIn: in/ahmady4hya" /></a>
+  &nbsp;
+  <a href="mailto:ahmadsamerps@gmail.com"><img src="assets/contact-email.svg" width="320" alt="Email: ahmadsamerps@gmail.com" /></a>
 </p>
 
 <p align="center">

@@ -43,7 +43,6 @@ I build complete web products, from the database and the API to a fast, polished
 <p align="center">
   <img src="https://img.shields.io/badge/Clean%2C%20readable%20code-161B22?style=flat-square" alt="Clean, readable code" />
   <img src="https://img.shields.io/badge/SOLID%20%26%20DRY-161B22?style=flat-square" alt="SOLID and DRY" />
-  <img src="https://img.shields.io/badge/Mobile--first%2C%20accessible%20UI-161B22?style=flat-square" alt="Mobile-first, accessible UI" />
   <img src="https://img.shields.io/badge/Rules%20enforced%20on%20the%20server-161B22?style=flat-square" alt="Business rules enforced on the server" />
 </p>
 

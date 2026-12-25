@@ -10,9 +10,9 @@ I build complete web products, from the database and the API to a fast, polished
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🛠️ Tech stack
+<h2 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" width="32" alt="" /> Tech stack</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,angular,ts,js,html,css&perline=9" alt="Java, Spring Boot, Angular, TypeScript, JavaScript, HTML, CSS" />
@@ -20,7 +20,9 @@ I build complete web products, from the database and the API to a fast, polished
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,postgres,supabase,git,jenkins,bitbucket,vercel&perline=9" alt="React, Next.js, Tailwind CSS, PostgreSQL, Supabase, Git, Jenkins, Bitbucket, Vercel" />
 </p>
 
-## 🤖 AI engineering
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<h2 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="32" alt="" /> AI engineering</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/RAG-7F5AF0?style=for-the-badge&logoColor=white" alt="RAG" />
@@ -30,23 +32,70 @@ I build complete web products, from the database and the API to a fast, polished
   <img src="https://img.shields.io/badge/MCP-D97757?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" />
 </p>
 
-- **RAG:** retrieval pipelines with embeddings and vector search, so answers come from your own data.
-- **LangChain & LangGraph:** LLM apps and multi-step agents with tools, memory and controlled flows.
-- **Langfuse:** tracing, evaluation and cost tracking for LLM apps in production.
-- **MCP servers:** connecting models to tools, APIs and databases through the Model Context Protocol.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9e0/512.gif" width="22" alt="" /> RAG</h3>
+      Retrieval pipelines with embeddings and vector search, so answers come from your own data.
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="22" alt="" /> LangChain &amp; LangGraph</h3>
+      LLM apps and multi-step agents with tools, memory and controlled flows.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" width="22" alt="" /> Langfuse</h3>
+      Tracing, evaluation and cost tracking for LLM apps in production.
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2699_fe0f/512.gif" width="22" alt="" /> MCP servers</h3>
+      Connecting models to tools, APIs and databases through the Model Context Protocol.
+    </td>
+  </tr>
+</table>
 
-## 💼 What I do
+<img src="assets/divider.svg" width="100%" alt="" />
 
-- **Backend:** REST APIs with Spring Boot and Java, clean architecture, validation and security.
-- **Frontend:** Angular and React / Next.js apps, responsive and accessible, with smooth motion.
-- **Databases:** PostgreSQL schema design, constraints, triggers and row-level security; Supabase.
-- **Delivery:** Git and Bitbucket workflows, CI/CD pipelines with Jenkins, code review, automated tests and deployment.
+<h2 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="32" alt="" /> What I do</h2>
 
-## 🌱 Principles
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Backend</h3>
+      REST APIs with Spring Boot and Java, clean architecture, validation and security.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Frontend</h3>
+      Angular and React / Next.js apps, responsive and accessible, with smooth motion.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Databases</h3>
+      PostgreSQL schema design, constraints, triggers and row-level security; Supabase.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Delivery</h3>
+      Git and Bitbucket workflows, CI/CD pipelines with Jenkins, code review, automated tests and deployment.
+    </td>
+  </tr>
+</table>
 
-Clean, readable code · SOLID and DRY · Mobile-first, accessible UI · Business rules enforced on the server
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 📫 Contact
+<h2 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f331/512.gif" width="32" alt="" /> Principles</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Clean%2C%20readable%20code-161B22?style=flat-square" alt="Clean, readable code" />
+  <img src="https://img.shields.io/badge/SOLID%20%26%20DRY-161B22?style=flat-square" alt="SOLID and DRY" />
+  <img src="https://img.shields.io/badge/Mobile--first%2C%20accessible%20UI-161B22?style=flat-square" alt="Mobile-first, accessible UI" />
+  <img src="https://img.shields.io/badge/Rules%20enforced%20on%20the%20server-161B22?style=flat-square" alt="Business rules enforced on the server" />
+</p>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<h2 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f91d/512.gif" width="32" alt="" /> Contact</h2>
 
 <p align="center">
   <a href="mailto:ahmadsamerps@gmail.com"><img src="https://img.shields.io/badge/Email-ahmadsamerps%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: ahmadsamerps@gmail.com" /></a>

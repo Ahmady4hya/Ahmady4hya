@@ -46,6 +46,12 @@ I build complete web products, from the database and the API to a fast, polished
 
 Clean, readable code · SOLID and DRY · Mobile-first, accessible UI · Business rules enforced on the server
 
+## 📫 Contact
+
+<p align="center">
+  <a href="mailto:ahmadsamerps@gmail.com"><img src="https://img.shields.io/badge/Email-ahmadsamerps%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: ahmadsamerps@gmail.com" /></a>
+</p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmady4hya/Ahmady4hya/output/github-snake-dark.svg" />

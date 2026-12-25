@@ -15,7 +15,7 @@ I build complete web products, from the database and the API to a fast, polished
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,cpp,spring,angular,ts,js,html,css&perline=9" alt="Java, C++, Spring Boot, Angular, TypeScript, JavaScript, HTML, CSS" />
   <br />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,postgres,supabase,git,docker,jenkins,bitbucket,vercel,notion&perline=11" alt="React, Next.js, Tailwind CSS, PostgreSQL, Supabase, Git, Docker, Jenkins, Bitbucket, Vercel, Notion" />
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,git,docker,jenkins,bitbucket,vercel,notion&perline=9" alt="PostgreSQL, Supabase, Git, Docker, Jenkins, Bitbucket, Vercel, Notion" />
 </p>
 
 <h2 align="center"><img src="assets/section-ai-engineering.svg" width="100%" alt="AI engineering" /></h2>

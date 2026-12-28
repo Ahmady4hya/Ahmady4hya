@@ -1,14 +1,14 @@
-# Ahmad Yahya
+![Ahmad Yahya · Software Engineer](assets/profile.svg)
 
-I’m a software engineer working with Java, Spring Boot, Angular, and PostgreSQL.
+[LinkedIn](https://www.linkedin.com/in/ahmady4hya/) · [Email](mailto:ahmadsamerps@gmail.com) · [Repositories](https://github.com/Ahmady4hya?tab=repositories)
 
-I care about how the pieces of a web app fit together. Take a booking form. The interface can show which seats are available, but if two people pick the same seat at once, the database has to prevent a double booking.
+I build web apps with **Java**, **Spring Boot**, **Angular**, and **PostgreSQL**. I’m especially interested in concurrency. What happens when two people try to book the last seat at the same time?
 
-I also build search tools that use embeddings to find relevant documents, and MCP servers that connect language models to APIs and databases.
+I also build document search tools with embeddings and connect language models to APIs through MCP servers.
 
-## Selected projects
+## Selected work
 
-- **[V-Travel](https://github.com/Ahmady4hya/V-Travel)** — A web app for booking trips to cities in Palestine, built with C# and ASP.NET.
-- **[Parallel sorting](https://github.com/Ahmady4hya/Parallel-Porject)** — Two implementations of odd-even transposition sort, one using Pthreads and the other OpenMP. The project compares their runtime against a sequential version.
-
-[LinkedIn](https://www.linkedin.com/in/ahmady4hya/) · [Email](mailto:ahmadsamerps@gmail.com)
+| Project | What I built |
+| :--- | :--- |
+| **[V-Travel](https://github.com/Ahmady4hya/V-Travel)** | A ticket booking app for trips to cities in Palestine. <br> `C#` `ASP.NET` |
+| **[Parallel sorting](https://github.com/Ahmady4hya/Parallel-Porject)** | A runtime comparison of parallel and sequential odd-even sorting. <br> `Pthreads` `OpenMP` |

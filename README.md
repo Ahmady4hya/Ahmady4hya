@@ -1,64 +1,14 @@
-<div align="center">
+# Ahmad Yahya
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:7f5af0,100:2cb67d&height=200&section=header&text=Ahmad%20Yahya&fontColor=ffffff&fontSize=52&animation=twinkling&desc=Software%20Engineer&descAlignY=72&descSize=20" alt="Ahmad Yahya, Software Engineer" width="100%" />
+I’m a software engineer working with Java, Spring Boot, Angular, and PostgreSQL.
 
-<a href="https://github.com/Ahmady4hya">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7F5AF0&center=true&vCenter=true&width=520&lines=Spring+Boot+%7C+Angular;Java+%C2%B7+TypeScript+%C2%B7+PostgreSQL;From+the+database+to+a+polished+UI" alt="Spring Boot | Angular · Java · TypeScript · PostgreSQL · From the database to a polished UI" />
-</a>
+I care about how the pieces of a web app fit together. Take a booking form. The interface can show which seats are available, but if two people pick the same seat at once, the database has to prevent a double booking.
 
-I build complete web products, from the database and the API to a fast, polished interface that works well on every screen.
+I also build search tools that use embeddings to find relevant documents, and MCP servers that connect language models to APIs and databases.
 
-</div>
+## Selected projects
 
-<h2 align="center"><img src="assets/section-tech-stack.svg" width="100%" alt="Tech stack" /></h2>
+- **[V-Travel](https://github.com/Ahmady4hya/V-Travel)** — A web app for booking trips to cities in Palestine, built with C# and ASP.NET.
+- **[Parallel sorting](https://github.com/Ahmady4hya/Parallel-Porject)** — Two implementations of odd-even transposition sort, one using Pthreads and the other OpenMP. The project compares their runtime against a sequential version.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,cpp,spring,angular,ts,js,html,css&perline=9" alt="Java, C++, Spring Boot, Angular, TypeScript, JavaScript, HTML, CSS" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=postgres,supabase,git,docker,jenkins,bitbucket,vercel,notion&perline=9" alt="PostgreSQL, Supabase, Git, Docker, Jenkins, Bitbucket, Vercel, Notion" />
-</p>
-
-<h2 align="center"><img src="assets/section-ai-engineering.svg" width="100%" alt="AI engineering" /></h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/RAG-7F5AF0?style=for-the-badge&logoColor=white" alt="RAG" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-2CB67D?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/MCP-D97757?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" />
-</p>
-
-- 🧠 **RAG**: retrieval pipelines with embeddings and vector search, so answers come from your own data.
-- ⚡ **LangChain & LangGraph**: LLM apps and multi-step agents with tools, memory and controlled flows.
-- 🔌 **MCP servers**: connecting models to tools, APIs and databases through the Model Context Protocol.
-
-<h2 align="center"><img src="assets/section-what-i-do.svg" width="100%" alt="What I do" /></h2>
-
-- ⚙️ **Backend**: REST APIs with Spring Boot and Java, clean architecture, validation and security.
-- 🎨 **Frontend**: Angular apps, responsive and accessible, with smooth motion.
-- 🗄️ **Databases**: PostgreSQL schema design, constraints, triggers and row-level security; Supabase.
-- 🚀 **Delivery**: Git and Bitbucket workflows, CI/CD pipelines with Jenkins, code review, automated tests and deployment.
-
-<h2 align="center"><img src="assets/section-principles.svg" width="100%" alt="Principles" /></h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Clean%2C%20readable%20code-161B22?style=flat-square" alt="Clean, readable code" />
-  <img src="https://img.shields.io/badge/SOLID%20%26%20DRY-161B22?style=flat-square" alt="SOLID and DRY" />
-  <img src="https://img.shields.io/badge/Rules%20enforced%20on%20the%20server-161B22?style=flat-square" alt="Business rules enforced on the server" />
-</p>
-
-<h2 align="center"><img src="assets/section-contact.svg" width="100%" alt="Contact" /></h2>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ahmady4hya/"><img src="assets/contact-linkedin.svg" width="320" alt="LinkedIn: in/ahmady4hya" /></a>
-  &nbsp;
-  <a href="mailto:ahmadsamerps@gmail.com"><img src="assets/contact-email.svg" width="320" alt="Email: ahmadsamerps@gmail.com" /></a>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmady4hya/Ahmady4hya/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Ahmady4hya/Ahmady4hya/output/github-snake.svg" alt="A snake eating my contribution graph" />
-  </picture>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,100:2cb67d&height=110&section=footer" alt="" width="100%" />
+[LinkedIn](https://www.linkedin.com/in/ahmady4hya/) · [Email](mailto:ahmadsamerps@gmail.com)
